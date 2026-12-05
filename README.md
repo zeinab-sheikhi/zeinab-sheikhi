@@ -1,6 +1,6 @@
 ### [![Typing SVG](https://readme-typing-svg.herokuapp.com?color=94D0FF&lines=Hi+there+%F0%9F%91%8B+I'm+Zeinab!)](https://git.io/typing-svg)
 
-Currently, I'm a PhD student at the University of Oxford, Generative Biology Institute (EIT) for making chromosome-scale DNA designs predictable with DNA models. I am advised by Prof. Peter Minary and Dr. Leopold Parts.
+I'm a PhD student at the University of Oxford's Generative Biology Institute (EIT), where I work on making chromosome-scale DNA designs predictable with DNA models. I am advised by Prof. Peter Minary and Dr. Leopold Parts.
 
 
 ### 🛠️ Skills
